@@ -1,14 +1,14 @@
 // GENERATO DA scripts/update_sim_data.py — non modificare a mano
 window.EGONON_SIM = {
- "asOf": "2026-10-30",
- "lastClose": 1365.71,
- "lastCloseDate": "2026-10-30",
+ "asOf": "2026-11-30",
+ "lastClose": 1325.46,
+ "lastCloseDate": "2026-11-30",
  "isin": "DE000A2UG4F2",
  "source": "Börse Düsseldorf (boerse-duesseldorf.de), chiusure di fine mese",
  "liveFrom": "2019-07",
  "rebasedFrom": "2025-11",
  "note": "Dati fino a 06/2019: simulazione retrospettiva della strategia. Da 07/2019: certificato DE000A2UG4F2 quotato. Dal mese indicato in rebasedFrom i rendimenti mensili sono ricalcolati dalle chiusure Börse Düsseldorf e agganciati alla serie storica totale del simulatore.",
- "updatedAt": "2026-11-30",
+ "updatedAt": "2026-12-03",
  "monthly": {
   "2010": {
    "4": 0,
@@ -241,27 +241,28 @@ window.EGONON_SIM = {
    "7": -3.7,
    "8": 2.35,
    "9": -0.74,
-   "10": -0.21
+   "10": -0.21,
+   "11": -2.95
   }
  },
  "kpi": {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-03",
   "source": "Börse Düsseldorf, indicatori ufficiali (Kennzahlen)",
-  "perf_1y": 0.45,
+  "perf_1y": 1.19,
   "maxdd_1y": -8.55,
-  "sharpe_1y": -0.2104,
-  "vola_1y": 8.81,
-  "perf_3y": 19.57,
+  "sharpe_1y": -0.0586,
+  "vola_1y": 8.84,
+  "perf_3y": 20.18,
   "maxdd_3y": -8.55,
-  "sharpe_3y": 0.5635,
-  "vola_3y": 7.0,
-  "perf_5y": 16.2,
+  "sharpe_3y": 0.6134,
+  "vola_3y": 7.01,
+  "perf_5y": 17.06,
   "maxdd_5y": -12.63,
-  "sharpe_5y": 0.1564,
-  "vola_5y": 6.85,
-  "price": 1325.49,
+  "sharpe_5y": 0.1946,
+  "vola_5y": 6.87,
+  "price": 1335.19,
   "ytd_from": "2025-12-30",
   "ytd_from_close": 1320.64,
-  "ytd": 0.37
+  "ytd": 1.1
  }
 };
