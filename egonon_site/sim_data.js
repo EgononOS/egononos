@@ -8,7 +8,7 @@ window.EGONON_SIM = {
  "liveFrom": "2019-07",
  "rebasedFrom": "2025-11",
  "note": "Dati fino a 06/2019: simulazione retrospettiva della strategia. Da 07/2019: certificato DE000A2UG4F2 quotato. Dal mese indicato in rebasedFrom i rendimenti mensili sono ricalcolati dalle chiusure Börse Düsseldorf e agganciati alla serie storica totale del simulatore.",
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-07",
  "monthly": {
   "2010": {
    "4": 0,
@@ -246,23 +246,23 @@ window.EGONON_SIM = {
   }
  },
  "kpi": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-07",
   "source": "Börse Düsseldorf, indicatori ufficiali (Kennzahlen)",
-  "perf_1y": 1.19,
+  "perf_1y": 1.81,
   "maxdd_1y": -8.55,
-  "sharpe_1y": -0.0586,
-  "vola_1y": 8.84,
-  "perf_3y": 20.18,
+  "sharpe_1y": 0.0555,
+  "vola_1y": 8.89,
+  "perf_3y": 21.24,
   "maxdd_3y": -8.55,
-  "sharpe_3y": 0.6134,
-  "vola_3y": 7.01,
-  "perf_5y": 17.06,
+  "sharpe_3y": 0.674,
+  "vola_3y": 7.02,
+  "perf_5y": 18.01,
   "maxdd_5y": -12.63,
-  "sharpe_5y": 0.1946,
-  "vola_5y": 6.87,
-  "price": 1335.19,
+  "sharpe_5y": 0.2291,
+  "vola_5y": 6.88,
+  "price": 1345.81,
   "ytd_from": "2025-12-30",
   "ytd_from_close": 1320.64,
-  "ytd": 1.1
+  "ytd": 1.91
  }
 };
